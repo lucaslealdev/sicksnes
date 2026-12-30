@@ -140,7 +140,7 @@ Without the bootloader (or with MiniCore bootloader) the arduino startup is fast
 #### 💾 2. Flash the firmware using Extreme Burner - AVR
 1. Open **Extreme Burner - AVR**.
 1. Under `Chip`, select **ATmega328P** (or the chip you have).
-1. Go to `File > Open Flash` and load the firmware `.hex` file [found here](https://github.com/lucaslealdev/sicksnes/releases/download/latest/sicksnes.hex).
+1. Go to `File > Open Flash` and load the firmware `.hex` file [found here](https://github.com/lucaslealdev/sicksnes/releases/latest/download/sicksnes.hex).
 1. Click the `Write All` button (chip icon with arrow) to start flashing.
 
 > ⚠️ If you see a "signature mismatch" warning, it's safe to ignore it when using an ATmega328PB.
